@@ -1,6 +1,7 @@
 [
   {
     "slug": "confucius",
+    "inTest": true,
     "name": "Confucius",
     "hanzi": "孔子",
     "ascii": "Kongzi",
@@ -37,6 +38,7 @@
   },
   {
     "slug": "dong-zhongshu",
+    "inTest": true,
     "name": "Dong Zhongshu",
     "hanzi": "董仲舒",
     "ascii": "Dong Zhongshu",
@@ -73,6 +75,7 @@
   },
   {
     "slug": "gongsun-long",
+    "inTest": true,
     "name": "Gongsun Long",
     "hanzi": "公孙龙",
     "ascii": "Gongsun Long",
@@ -109,6 +112,7 @@
   },
   {
     "slug": "han-feizi",
+    "inTest": true,
     "name": "Han Feizi",
     "hanzi": "韩非",
     "ascii": "Han Fei",
@@ -145,6 +149,7 @@
   },
   {
     "slug": "he-yan",
+    "inTest": false,
     "name": "He Yan",
     "hanzi": "何晏",
     "ascii": "He Yan",
@@ -181,6 +186,7 @@
   },
   {
     "slug": "hui-shi",
+    "inTest": true,
     "name": "Hui Shi",
     "hanzi": "惠施",
     "ascii": "Hui Shi",
@@ -215,6 +221,7 @@
   },
   {
     "slug": "ji-kang",
+    "inTest": false,
     "name": "Ji Kang",
     "hanzi": "嵇康",
     "ascii": "Ji Kang",
@@ -249,6 +256,7 @@
   },
   {
     "slug": "laozi",
+    "inTest": true,
     "name": "Laozi",
     "hanzi": "老子",
     "ascii": "Laozi",
@@ -285,6 +293,7 @@
   },
   {
     "slug": "mencius",
+    "inTest": false,
     "name": "Mencius",
     "hanzi": "孟子",
     "ascii": "Mencius",
@@ -319,6 +328,7 @@
   },
   {
     "slug": "mozi",
+    "inTest": true,
     "name": "Mozi",
     "hanzi": "墨子",
     "ascii": "Mozi",
@@ -355,6 +365,7 @@
   },
   {
     "slug": "shen-buhai",
+    "inTest": false,
     "name": "Shen Buhai",
     "hanzi": "申不害",
     "ascii": "Shen Buhai",
@@ -391,6 +402,7 @@
   },
   {
     "slug": "wang-bi",
+    "inTest": true,
     "name": "Wang Bi",
     "hanzi": "王弼",
     "ascii": "Wang Bi",
@@ -427,6 +439,7 @@
   },
   {
     "slug": "wang-chong",
+    "inTest": true,
     "name": "Wang Chong",
     "hanzi": "王充",
     "ascii": "Wang Chong",
@@ -461,6 +474,7 @@
   },
   {
     "slug": "xunzi",
+    "inTest": true,
     "name": "Xunzi",
     "hanzi": "荀子",
     "ascii": "Xunzi",
@@ -497,6 +511,7 @@
   },
   {
     "slug": "zhuangzi",
+    "inTest": true,
     "name": "Zhuangzi",
     "hanzi": "庄子",
     "ascii": "Zhuangzi",
@@ -533,6 +548,7 @@
   },
   {
     "slug": "aristotle",
+    "inTest": true,
     "name": "Aristotle",
     "hanzi": "亚里士多德",
     "ascii": "Aristotle",
@@ -569,6 +585,7 @@
   },
   {
     "slug": "diogenes",
+    "inTest": true,
     "name": "Diogenes of Sinope",
     "hanzi": "第欧根尼",
     "ascii": "Diogenes",
@@ -603,6 +620,7 @@
   },
   {
     "slug": "epictetus",
+    "inTest": true,
     "name": "Epictetus",
     "hanzi": "爱比克泰德",
     "ascii": "Epictetus",
@@ -639,6 +657,7 @@
   },
   {
     "slug": "epicurus",
+    "inTest": true,
     "name": "Epicurus",
     "hanzi": "伊壁鸠鲁",
     "ascii": "Epicurus",
@@ -675,6 +694,7 @@
   },
   {
     "slug": "heraclitus",
+    "inTest": false,
     "name": "Heraclitus",
     "hanzi": "赫拉克利特",
     "ascii": "Heraclitus",
@@ -709,6 +729,7 @@
   },
   {
     "slug": "lucretius",
+    "inTest": true,
     "name": "Lucretius",
     "hanzi": "卢克莱修",
     "ascii": "Lucretius",
@@ -745,6 +766,7 @@
   },
   {
     "slug": "marcus-aurelius",
+    "inTest": true,
     "name": "Marcus Aurelius",
     "hanzi": "马可·奥勒留",
     "ascii": "Marcus Aurelius",
@@ -779,6 +801,7 @@
   },
   {
     "slug": "parmenides",
+    "inTest": false,
     "name": "Parmenides",
     "hanzi": "巴门尼德",
     "ascii": "Parmenides",
@@ -813,6 +836,7 @@
   },
   {
     "slug": "plato",
+    "inTest": true,
     "name": "Plato",
     "hanzi": "柏拉图",
     "ascii": "Plato",
@@ -849,6 +873,7 @@
   },
   {
     "slug": "plotinus",
+    "inTest": true,
     "name": "Plotinus",
     "hanzi": "普罗提诺",
     "ascii": "Plotinus",
@@ -883,6 +908,7 @@
   },
   {
     "slug": "protagoras",
+    "inTest": false,
     "name": "Protagoras",
     "hanzi": "普罗泰戈拉",
     "ascii": "Protagoras",
@@ -919,6 +945,7 @@
   },
   {
     "slug": "pyrrho",
+    "inTest": true,
     "name": "Pyrrho",
     "hanzi": "皮浪",
     "ascii": "Pyrrho",
@@ -951,6 +978,7 @@
   },
   {
     "slug": "sextus",
+    "inTest": true,
     "name": "Sextus Empiricus",
     "hanzi": "塞克斯都",
     "ascii": "Sextus",
@@ -981,6 +1009,7 @@
   },
   {
     "slug": "socrates",
+    "inTest": true,
     "name": "Socrates",
     "hanzi": "苏格拉底",
     "ascii": "Socrates",
@@ -1017,6 +1046,7 @@
   },
   {
     "slug": "zeno-citium",
+    "inTest": true,
     "name": "Zeno of Citium",
     "hanzi": "芝诺",
     "ascii": "Zeno",
@@ -1049,6 +1079,7 @@
   },
   {
     "slug": "carvaka",
+    "inTest": true,
     "name": "Carvaka",
     "hanzi": "斫婆迦",
     "ascii": "Carvaka",
@@ -1079,6 +1110,7 @@
   },
   {
     "slug": "nagarjuna",
+    "inTest": false,
     "name": "Nāgārjuna",
     "hanzi": "龙树",
     "ascii": "Nagarjuna",
