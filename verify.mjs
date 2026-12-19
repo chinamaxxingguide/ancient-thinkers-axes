@@ -11,6 +11,13 @@ const bad = (msg) => { console.error('FAIL ' + msg); fail++; };
 
 if (thinkers.length !== 32) bad(`expected 32 figures, found ${thinkers.length}`);
 if (new Set(thinkers.map((t) => t.slug)).size !== thinkers.length) bad('duplicate slug');
+const live = thinkers.filter((t) => t.inTest);
+if (live.length !== 24) bad(`expected 24 figures in the public test, found ${live.length}`);
+if (thinkers.length - live.length !== 8) bad(`expected 8 prepared figures outside the test, found ${thinkers.length - live.length}`);
+const testSet = new Set(live.map((t) => t.slug));
+for (const s of ['parmenides', 'heraclitus', 'protagoras', 'mencius', 'shen-buhai', 'he-yan', 'ji-kang', 'nagarjuna']) {
+  if (testSet.has(s)) bad(`${s} should be marked outside the public test`);
+}
 
 const NO_QUOTE = new Set(['pyrrho', 'sextus', 'zeno-citium', 'carvaka']); // documented gaps: no surviving one-line quotation carries a clean source
 
