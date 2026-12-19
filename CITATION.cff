@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these placements, cite the version you used."
+title: "Ancient Thinkers on Six Axes"
+abstract: "Six-axis placements (inner, solitude, motion, ritual, appetite, turn) for 32 ancient thinkers, with archetype, behavioural signals and sourced quotations."
+authors:
+  - name: "Chinamaxxing Guide"
+    website: "https://philosophypath.com"
+version: 1.0.0
+date-released: "2026-12-19"
+license: CC-BY-4.0
+repository-code: "https://github.com/chinamaxxingguide/ancient-thinkers-axes"
+keywords:
+  - ancient philosophy
+  - comparative philosophy
+  - open data
+  - personality test
