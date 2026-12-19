@@ -2,7 +2,7 @@
 
 Six-axis placements for **32 ancient thinkers** — 15 Greek, 15 Chinese, 2 Indian — each scored 0–100 on *inner, solitude, motion, ritual, appetite, turn*, with the archetype, the one-line essence, three behavioural signals and one sourced quotation that the placement is meant to explain.
 
-This is the data behind the free test at [philosophypath.com](https://philosophypath.com), published so that a claim like "Socrates is the Questioner" can be inspected, disagreed with, and re-used — not so it can be mistaken for measurement.
+This is the data behind the free test at [ancientphilosophypath.com](https://ancientphilosophypath.com), published so that a claim like "Socrates is the Questioner" can be inspected, disagreed with, and re-used — not so it can be mistaken for measurement.
 
 The public test draws on **24** of the 32 figures; its 96 types are anchored to that count, so the other 8 are complete records held back rather than half-finished ones. Each record carries `inTest` (`true` for the 24, `false` for the 8) and `match.mjs` queries the 24 by default.
 
