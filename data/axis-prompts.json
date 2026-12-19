@@ -1,0 +1,36 @@
+{
+  "axes": [
+    "inner",
+    "solitude",
+    "motion",
+    "ritual",
+    "appetite",
+    "turn"
+  ],
+  "domains": {
+    "work": {
+      "inner": "Your best work happens before anyone sees it. You draft, discard, redraft in private and then present the fourth version as if it were the first. The cost is that nobody sees the labour, so nobody prices it in — and you start to believe it was not labour.",
+      "solitude": "You do your real work alone and your visible work in rooms, and the two are not the same size. Meetings cost you more than they cost other people, and you have been paying that bill quietly for years without putting it on an invoice.",
+      "motion": "You are the person who starts the thing before the brief is finished, which is why you are trusted with stuck projects and why some of them stay half-built. Your value is in the first week. Your risk is in the fourth.",
+      "ritual": "You work best inside a shape: same start, same order, same desk. Take the shape away and your output drops by half while your effort stays the same, and you will blame yourself for a missing table.",
+      "appetite": "You say yes to work because it is interesting, then discover the price in month two. The pattern is not overwork. It is agreeing at the moment of interest and renegotiating at the moment of cost, which is always too late.",
+      "turn": "You keep the project that should have been closed. It sits in the list, taking a little attention every week, and the attention is the cost — not the hours, the background load."
+    },
+    "people": {
+      "inner": "You process people privately. Something happens, you take it away, and by the time you speak about it you have already decided what it means — which means the other person never gets to be part of the interpretation.",
+      "solitude": "You disappear when you are struggling, and the disappearance reads as coldness to people who would have helped. They are not wrong to read it that way; they simply do not have your interior to compare it with.",
+      "motion": "You move first in a conflict. Sometimes that is courage and sometimes it is a way of making the conversation happen on your terms, before the other person has worked out what they think.",
+      "ritual": "You show care through repetition: the call every Sunday, the same restaurant, the thing done the same way. People who need novelty read this as distance, and both readings are honest.",
+      "appetite": "You take the warmth when it is offered, quickly, without checking whether you can return it. Then you feel owed and owing at the same time, and neither feeling gets said out loud.",
+      "turn": "You stay in relationships past their end, and you call it loyalty. The other person usually knows before you do, which means for a while you are the last one still performing the thing."
+    },
+    "week": {
+      "inner": "Your week is decided in your head on Sunday and revised in your head by Wednesday. The plan never reaches paper, so it never gets tested, and you experience the failure as a personal quality rather than a missing step.",
+      "solitude": "An empty evening is either the best part of your week or a small defeat, and the difference is not the evening. It is whether you chose it or it happened to you.",
+      "motion": "You have more started things than finished ones in the flat, the inbox, the browser. Each is cheap on its own and collectively they form a queue that never moves, which you experience as low-level pressure.",
+      "ritual": "Your week has a spine: the same morning, the same walk, the same shop. When the spine breaks — travel, illness, a house move — you do not adjust. You wait for the shape to come back.",
+      "appetite": "Your week is spent in small unrecorded purchases: the takeaway, the scroll, the yes. None of them is a problem. Together they are the reason the month feels thin when you add it up.",
+      "turn": "Your week contains one obligation that is already over. You still do it, still resent it, and still have not said the sentence that would end it."
+    }
+  }
+}
