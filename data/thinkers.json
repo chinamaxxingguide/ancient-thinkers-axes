@@ -1,0 +1,1114 @@
+[
+  {
+    "slug": "confucius",
+    "name": "Confucius",
+    "hanzi": "孔子",
+    "ascii": "Kongzi",
+    "tradition": "chinese",
+    "era": "551–479 BCE · Lu (Qufu)",
+    "role": "Teacher · editor of the rites",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Keeper of the Form",
+      "zh": "守礼者"
+    },
+    "essence": "He thought a person is made by what they do repeatedly, and that a country is made the same way.",
+    "axes": {
+      "inner": 50,
+      "solitude": 35,
+      "motion": 78,
+      "ritual": 95,
+      "appetite": 58,
+      "turn": 20
+    },
+    "signals": [
+      "You notice when someone skips the thing that used to be done properly.",
+      "You would rather reform a practice than abolish it.",
+      "You keep teaching people who did not ask to be taught."
+    ],
+    "quote": {
+      "text": "己所不欲，勿施于人。",
+      "translation": "What you do not want for yourself, do not do to others.",
+      "source": "《论语·卫灵公》"
+    },
+    "places": [
+      "qufu"
+    ]
+  },
+  {
+    "slug": "dong-zhongshu",
+    "name": "Dong Zhongshu",
+    "hanzi": "董仲舒",
+    "ascii": "Dong Zhongshu",
+    "tradition": "chinese",
+    "era": "c. 179–104 BCE · Guangchuan, Chang'an",
+    "role": "Han Confucian · the Three Responses on Heaven and Humanity",
+    "category": "politics",
+    "archetype": {
+      "en": "Architect of Heaven and State",
+      "zh": "天人建筑师"
+    },
+    "essence": "He built the architecture that made Confucianism a state doctrine: heaven responds to the ruler's conduct through omens and seasons, so misgovernment is not only immoral but cosmically visible — and ritual is the mechanism that keeps the two in step.",
+    "axes": {
+      "inner": 30,
+      "solitude": 27,
+      "motion": 54,
+      "ritual": 89,
+      "appetite": 45,
+      "turn": 21
+    },
+    "signals": [
+      "You think a rule is doing its job when it shapes behaviour without needing enforcement.",
+      "You notice how much of an organisation's ethics is actually its calendar and its ceremonies.",
+      "You are willing to use a cosmology you do not personally believe in, because it makes people behave."
+    ],
+    "quote": {
+      "text": "道之大原出於天，天不變，道亦不變。",
+      "translation": "The great source of the way is heaven; heaven does not change, and so the way does not change.",
+      "source": "Dong Zhongshu, in Ban Gu, Han Shu, 'Biography of Dong Zhongshu' (天人三策)"
+    },
+    "places": [
+      "dezhou"
+    ]
+  },
+  {
+    "slug": "gongsun-long",
+    "name": "Gongsun Long",
+    "hanzi": "公孙龙",
+    "ascii": "Gongsun Long",
+    "tradition": "chinese",
+    "era": "c. 320–250 BCE · Zhao (Handan)",
+    "role": "Logician · six chapters survive, the rest are fragments",
+    "category": "logic",
+    "archetype": {
+      "en": "The Splitter",
+      "zh": "析词者"
+    },
+    "essence": "He held that a name picks out one thing and not another: 'white horse' names the colour and the shape together, 'horse' names the shape alone, so the two names do not cover the same set — and a state that cannot keep its names apart cannot keep its orders straight.",
+    "axes": {
+      "inner": 70,
+      "solitude": 62,
+      "motion": 25,
+      "ritual": 52,
+      "appetite": 20,
+      "turn": 30
+    },
+    "signals": [
+      "You stop a conversation to ask what a word is actually covering.",
+      "You would rather be pedantic and right than fluent and vague.",
+      "You have seen a policy fail because two departments used one word for two things."
+    ],
+    "quote": {
+      "text": "白馬非馬。",
+      "translation": "A white horse is not a horse.",
+      "source": "Gongsun Long, 白馬論 (White Horse Dialogue)"
+    },
+    "places": [
+      "handan"
+    ]
+  },
+  {
+    "slug": "han-feizi",
+    "name": "Han Feizi",
+    "hanzi": "韩非",
+    "ascii": "Han Fei",
+    "tradition": "chinese",
+    "era": "c. 280–233 BCE · Han state, Qin",
+    "role": "Legalist · died in a Qin prison",
+    "category": "politics",
+    "archetype": {
+      "en": "The Realist",
+      "zh": "察势者"
+    },
+    "essence": "He thought the ruler who trusts his ministers is already lost, and that institutions must work even for people who do not love you.",
+    "axes": {
+      "inner": 38,
+      "solitude": 64,
+      "motion": 66,
+      "ritual": 78,
+      "appetite": 22,
+      "turn": 78
+    },
+    "signals": [
+      "You hear what a person wants before you hear what they say.",
+      "You trust a rule more than a promise.",
+      "You have been called cold for describing a situation accurately."
+    ],
+    "quote": {
+      "text": "是以圣人不期修古，不法常可。",
+      "translation": "Therefore the sage does not expect to follow antiquity, nor takes the always-acceptable as law.",
+      "source": "《韩非子·五蠹》"
+    },
+    "places": [
+      "xinzheng"
+    ]
+  },
+  {
+    "slug": "he-yan",
+    "name": "He Yan",
+    "hanzi": "何晏",
+    "ascii": "He Yan",
+    "tradition": "chinese",
+    "era": "c. 190–249 CE · Luoyang",
+    "role": "Xuanxue · Analects commentary, collected in the Lunyu Jijie; writings partly lost",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The Root of Nothing",
+      "zh": "以无为本"
+    },
+    "essence": "He argued that all the named things depend on something unnamed: being comes from non-being, the rites are the trace of a root that cannot itself be a thing, and the sage is the one who embodies that root without talking about it. It is the first Chinese metaphysics built as a system rather than as a comment.",
+    "axes": {
+      "inner": 80,
+      "solitude": 55,
+      "motion": 40,
+      "ritual": 55,
+      "appetite": 70,
+      "turn": 45
+    },
+    "signals": [
+      "You explain a custom by pointing at what it used to protect.",
+      "You are comfortable saying that the most important thing here cannot be named.",
+      "You have paid a high price for a style of life others found frivolous."
+    ],
+    "quote": {
+      "text": "有之以為利，無之以為用。",
+      "translation": "What is there gives the profit; what is not there gives the use.",
+      "source": "Laozi 11, as read by the xuanxue commentators; He Yan's 无名论 is lost but quoted in fragments"
+    },
+    "places": [
+      "luoyang"
+    ]
+  },
+  {
+    "slug": "hui-shi",
+    "name": "Hui Shi",
+    "hanzi": "惠施",
+    "ascii": "Hui Shi",
+    "tradition": "chinese",
+    "era": "c. 370–310 BCE · Wei (Daliang)",
+    "role": "Dialectician and minister · writings lost; ten propositions preserved in Zhuangzi 33",
+    "category": "logic",
+    "archetype": {
+      "en": "The Ten Propositions",
+      "zh": "十事"
+    },
+    "essence": "He argued that all things are alike in some respect and different in another, that the categories people use to separate them are conveniences, and that if you take the largest view the ten thousand things are one body — a claim his friend Zhuangzi loved and his rivals thought dangerous.",
+    "axes": {
+      "inner": 35,
+      "solitude": 45,
+      "motion": 68,
+      "ritual": 22,
+      "appetite": 48,
+      "turn": 72
+    },
+    "signals": [
+      "You keep finding the respect in which two opposite things are the same.",
+      "You are more interested in the frame than in the item inside it.",
+      "You have changed a large plan late, because the whole picture changed."
+    ],
+    "quote": {
+      "text": "氾愛萬物，天地一體也。",
+      "translation": "Love all things without distinction: heaven and earth are one body.",
+      "source": "Zhuangzi, chapter 33 (Under Heaven), reporting Hui Shi's propositions"
+    },
+    "places": []
+  },
+  {
+    "slug": "ji-kang",
+    "name": "Ji Kang",
+    "hanzi": "嵇康",
+    "ascii": "Ji Kang",
+    "tradition": "chinese",
+    "era": "c. 223–262 CE · Qiao, Shanyang, Luoyang",
+    "role": "Xuanxue · On Music Having Neither Sorrow nor Joy; On Nourishing Life; letters",
+    "category": "aesthetics",
+    "archetype": {
+      "en": "The Sound Without Sorrow",
+      "zh": "声无哀乐"
+    },
+    "essence": "He argued that sound itself carries no grief and no joy: what moves us is what we bring, and the harmony of music is a formal property, not a moral one. From there he refused the whole Confucian account of music as a tool of government, and lived — briefly — as if the refusal were practical.",
+    "axes": {
+      "inner": 72,
+      "solitude": 78,
+      "motion": 45,
+      "ritual": 15,
+      "appetite": 55,
+      "turn": 75
+    },
+    "signals": [
+      "You separate the thing from the feeling it is supposed to produce.",
+      "You have declined an office on grounds you were told were not serious.",
+      "You would rather be difficult than be useful."
+    ],
+    "quote": {
+      "text": "聲音自當以善惡為主，則無關於哀樂。",
+      "translation": "Sound is good or bad in itself, and has nothing to do with sorrow or joy.",
+      "source": "Ji Kang, 声无哀乐论 (On Music Having Neither Sorrow nor Joy)"
+    },
+    "places": []
+  },
+  {
+    "slug": "laozi",
+    "name": "Laozi",
+    "hanzi": "老子",
+    "ascii": "Laozi",
+    "tradition": "chinese",
+    "era": "Traditionally dated 6th c. BCE · text compiled c. 4th–3rd c. BCE",
+    "role": "Attributed author of the Daodejing",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The Withdrawer",
+      "zh": "退者"
+    },
+    "essence": "He thought the strongest move is often to not move, and that most effort is a way of getting in your own way.",
+    "axes": {
+      "inner": 92,
+      "solitude": 85,
+      "motion": 15,
+      "ritual": 22,
+      "appetite": 45,
+      "turn": 75
+    },
+    "signals": [
+      "Your instinct in a conflict is to stop pushing, which reads as passivity to others.",
+      "You have noticed that the best thing you did last year was something you didn't do.",
+      "You are suspicious of anyone who is certain about the right amount of effort."
+    ],
+    "quote": {
+      "text": "道可道，非常道。",
+      "translation": "The way that can be spoken of is not the constant way.",
+      "source": "《道德经》第一章"
+    },
+    "places": [
+      "hangu-pass"
+    ]
+  },
+  {
+    "slug": "mencius",
+    "name": "Mencius",
+    "hanzi": "孟子",
+    "ascii": "Mencius",
+    "tradition": "chinese",
+    "era": "c. 372–289 BCE · Zou, Qi, Wei",
+    "role": "Confucian · seven books, compiled with his disciples",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Sprout",
+      "zh": "四端"
+    },
+    "essence": "He argued that human nature is good in the way a field is a field: the four beginnings — compassion, shame, deference, right and wrong — are already there, and the work of a life is to grow them rather than to install them. Politics follows: a ruler who damages the sprouts loses the mandate, and the people may say so.",
+    "axes": {
+      "inner": 55,
+      "solitude": 30,
+      "motion": 60,
+      "ritual": 62,
+      "appetite": 45,
+      "turn": 40
+    },
+    "signals": [
+      "You assume people are better than their incentives suggest, and are usually right.",
+      "You explain failures of conduct as damage rather than wickedness.",
+      "You have argued with a boss on the grounds that the arrangement itself is wrong."
+    ],
+    "quote": {
+      "text": "人皆有不忍人之心。",
+      "translation": "All human beings have a heart that cannot bear to see others suffer.",
+      "source": "Mencius 2A6 (the child at the well)"
+    },
+    "places": []
+  },
+  {
+    "slug": "mozi",
+    "name": "Mozi",
+    "hanzi": "墨子",
+    "ascii": "Mozi",
+    "tradition": "chinese",
+    "era": "c. 470–391 BCE · birthplace disputed (Lu / Song / Teng)",
+    "role": "Founder of the Mohist school · defender of cities",
+    "category": "politics",
+    "archetype": {
+      "en": "The Engineer of Fairness",
+      "zh": "兼爱者"
+    },
+    "essence": "He thought partial love is the root of every war, and then he built the machines to defend the cities anyway.",
+    "axes": {
+      "inner": 38,
+      "solitude": 30,
+      "motion": 90,
+      "ritual": 55,
+      "appetite": 35,
+      "turn": 48
+    },
+    "signals": [
+      "You organise when others are still discussing.",
+      "You find it easier to care about strangers than to like your neighbours.",
+      "You have built something practical because the argument was going nowhere."
+    ],
+    "quote": {
+      "text": "兼相爱，交相利。",
+      "translation": "Love one another impartially, and benefit one another.",
+      "source": "《墨子·兼爱中》"
+    },
+    "places": [
+      "tengzhou"
+    ]
+  },
+  {
+    "slug": "shen-buhai",
+    "name": "Shen Buhai",
+    "hanzi": "申不害",
+    "ascii": "Shen Buhai",
+    "tradition": "chinese",
+    "era": "c. 385–337 BCE · Zheng, Han",
+    "role": "Legalist · writings lost; fragments in the Han Feizi and the histories",
+    "category": "politics",
+    "archetype": {
+      "en": "The Unreadable Ruler",
+      "zh": "术"
+    },
+    "essence": "He taught that a ruler governs by method rather than by virtue: check performance against title, keep your own preferences invisible, and let the machinery of office do the work. Where Shang Yang made law public and severe, Shen Buhai made the ruler opaque — and Han Feizi put the two together.",
+    "axes": {
+      "inner": 62,
+      "solitude": 60,
+      "motion": 35,
+      "ritual": 30,
+      "appetite": 35,
+      "turn": 22
+    },
+    "signals": [
+      "You would rather fix the process than argue about the person.",
+      "You keep your own view out of a meeting until the others have spoken.",
+      "You have watched a competent colleague lose to a well-liked one."
+    ],
+    "quote": {
+      "text": "術者，因任而授官，循名而責實。",
+      "translation": "Method: appoint by capacity, and hold the name accountable to the result.",
+      "source": "Shen Buhai as summarised in Han Feizi, chapter 43 (定法)"
+    },
+    "places": [
+      "xinzheng"
+    ]
+  },
+  {
+    "slug": "wang-bi",
+    "name": "Wang Bi",
+    "hanzi": "王弼",
+    "ascii": "Wang Bi",
+    "tradition": "chinese",
+    "era": "226–249 CE · Luoyang",
+    "role": "Commentator · Laozi and the Book of Changes; died at twenty-four",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The Young Commentator",
+      "zh": "少年注家"
+    },
+    "essence": "He read the old texts for their intention rather than their words: the sage's meaning can be grasped and the wording forgotten, and behind the many names there is one thing that cannot be named — which is why his commentaries on Laozi and the Changes outlived the dynasty that employed him.",
+    "axes": {
+      "inner": 88,
+      "solitude": 70,
+      "motion": 25,
+      "ritual": 42,
+      "appetite": 15,
+      "turn": 50
+    },
+    "signals": [
+      "You quote a rule and then explain why it exists, in the same breath.",
+      "You are more interested in what a text meant than in what it said.",
+      "You have been told you are too young to be this sure, and were right anyway."
+    ],
+    "quote": {
+      "text": "得意忘言。",
+      "translation": "Get the meaning, and forget the words.",
+      "source": "Wang Bi, 周易略例 · 明象 (Outline of the Changes, 'Clarifying the Images')"
+    },
+    "places": [
+      "luoyang"
+    ]
+  },
+  {
+    "slug": "wang-chong",
+    "name": "Wang Chong",
+    "hanzi": "王充",
+    "ascii": "Wang Chong",
+    "tradition": "chinese",
+    "era": "27–c. 97 CE · Kuaiji, Luoyang",
+    "role": "Han critic · author of the Lunheng, eighty-five chapters, largely intact",
+    "category": "epistemology",
+    "archetype": {
+      "en": "The One Who Doubted the Omens",
+      "zh": "疑灾异者"
+    },
+    "essence": "He spent a life arguing that heaven does not answer: an omen is not a message, a reputation is not a merit, and a claim is worth only the evidence attached to it.",
+    "axes": {
+      "inner": 45,
+      "solitude": 62,
+      "motion": 58,
+      "ritual": 40,
+      "appetite": 42,
+      "turn": 52
+    },
+    "signals": [
+      "You ask who benefits from a claim before you ask whether it is true.",
+      "You notice when a story is being used as an argument.",
+      "You would rather be unimpressive and correct than quoted and wrong."
+    ],
+    "quote": {
+      "text": "天地合气，万物自生。",
+      "translation": "Heaven and earth combine their qi, and the myriad things come to be of themselves.",
+      "source": "Wang Chong, Lunheng, chapter 自然 (Spontaneity)"
+    },
+    "places": []
+  },
+  {
+    "slug": "xunzi",
+    "name": "Xunzi",
+    "hanzi": "荀子",
+    "ascii": "Xunzi",
+    "tradition": "chinese",
+    "era": "c. 310–235 BCE · Zhao, Qi, Chu",
+    "role": "Ritualist · teacher of Han Feizi and Li Si",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Cultivator",
+      "zh": "化性者"
+    },
+    "essence": "He thought you are not born good — you are born raw, and what makes you good is what you do to yourself on purpose.",
+    "axes": {
+      "inner": 40,
+      "solitude": 36,
+      "motion": 66,
+      "ritual": 92,
+      "appetite": 32,
+      "turn": 28
+    },
+    "signals": [
+      "You assume the instinct is wrong and the habit is right.",
+      "You keep a practice going long after the feeling has gone.",
+      "You are harder on yourself than on anyone else, and you think that is fair."
+    ],
+    "quote": {
+      "text": "青，取之于蓝，而青于蓝。",
+      "translation": "Blue comes from the indigo plant, yet it is bluer than the plant.",
+      "source": "《荀子·劝学》"
+    },
+    "places": [
+      "lanling"
+    ]
+  },
+  {
+    "slug": "zhuangzi",
+    "name": "Zhuangzi",
+    "hanzi": "庄子",
+    "ascii": "Zhuangzi",
+    "tradition": "chinese",
+    "era": "c. 369–286 BCE · Meng",
+    "role": "Wanderer · the only ancient Chinese philosopher who is funny",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The Transformer",
+      "zh": "化者"
+    },
+    "essence": "He thought the self you are defending is a story you keep telling, and that the joke is on whoever takes it literally.",
+    "axes": {
+      "inner": 70,
+      "solitude": 72,
+      "motion": 52,
+      "ritual": 15,
+      "appetite": 72,
+      "turn": 88
+    },
+    "signals": [
+      "You can argue both sides and mean neither.",
+      "You have changed your life on the strength of a joke.",
+      "People find you hard to pin down and you take that as a compliment."
+    ],
+    "quote": {
+      "text": "天地与我并生，而万物与我为一。",
+      "translation": "Heaven and earth were born with me, and the ten thousand things are one with me.",
+      "source": "《庄子·齐物论》"
+    },
+    "places": [
+      "mengcheng"
+    ]
+  },
+  {
+    "slug": "aristotle",
+    "name": "Aristotle",
+    "hanzi": "亚里士多德",
+    "ascii": "Aristotle",
+    "tradition": "greek",
+    "era": "384–322 BCE · Stagira, Athens, Chalcis",
+    "role": "Cataloguer · tutor of Alexander",
+    "category": "logic",
+    "archetype": {
+      "en": "The Sorter",
+      "zh": "分门者"
+    },
+    "essence": "He believed you understand a thing when you can say what kind of thing it is — and he spent his life saying it.",
+    "axes": {
+      "inner": 50,
+      "solitude": 40,
+      "motion": 32,
+      "ritual": 75,
+      "appetite": 80,
+      "turn": 18
+    },
+    "signals": [
+      "Your first instinct with a mess is to divide it into kinds.",
+      "You trust the middle course more than the dramatic one.",
+      "You would rather finish the survey than have the insight."
+    ],
+    "quote": {
+      "text": "πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει.",
+      "translation": "All human beings by nature desire to know.",
+      "source": "Aristotle, Metaphysics 1.980a21"
+    },
+    "places": [
+      "lykeion"
+    ]
+  },
+  {
+    "slug": "diogenes",
+    "name": "Diogenes of Sinope",
+    "hanzi": "第欧根尼",
+    "ascii": "Diogenes",
+    "tradition": "greek",
+    "era": "c. 412–323 BCE · Sinope, Athens, Corinth",
+    "role": "Cynic · no writings survive; he is known through anecdote",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Refuser",
+      "zh": "拒绝者"
+    },
+    "essence": "He put every convention on trial and answered with his body: he ate in the market, slept in a jar, and told Alexander to step out of his sunlight.",
+    "axes": {
+      "inner": 36,
+      "solitude": 40,
+      "motion": 82,
+      "ritual": 16,
+      "appetite": 25,
+      "turn": 86
+    },
+    "signals": [
+      "You would rather be embarrassing in public than false in private.",
+      "You test a rule by asking what happens if nobody enforces it.",
+      "You have already walked away from something you spent years building."
+    ],
+    "quote": {
+      "text": "ἄνθρωπον ζητῶ.",
+      "translation": "I am looking for a human being.",
+      "source": "Diogenes Laertius, Lives of the Philosophers 6.41 (an anecdote, centuries after his death)"
+    },
+    "places": []
+  },
+  {
+    "slug": "epictetus",
+    "name": "Epictetus",
+    "hanzi": "爱比克泰德",
+    "ascii": "Epictetus",
+    "tradition": "greek",
+    "era": "c. 50–135 CE · Hierapolis, Rome, Nicopolis",
+    "role": "Stoic teacher · a slave, then freed; his lectures were written down by a student",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Freedman",
+      "zh": "被释放者"
+    },
+    "essence": "He taught that nothing is yours except what you do with what happens; body, reputation and other people are on loan, and the loan can be called in without notice.",
+    "axes": {
+      "inner": 82,
+      "solitude": 55,
+      "motion": 45,
+      "ritual": 78,
+      "appetite": 32,
+      "turn": 55
+    },
+    "signals": [
+      "You separate the situation from your opinion of the situation, out loud, before you act.",
+      "You keep a small routine that nobody else can see, and you keep it on bad days.",
+      "You stop arguing with people about things that are not in their hands either."
+    ],
+    "quote": {
+      "text": "Ταράσσει τοὺς ἀνθρώπους οὐ τὰ πράγματα, ἀλλὰ τὰ περὶ τῶν πραγμάτων δόγματα.",
+      "translation": "People are disturbed not by things, but by the judgements they form about things.",
+      "source": "Epictetus, Enchiridion 5 (Arrian's transcript of his lectures)"
+    },
+    "places": [
+      "nicopolis"
+    ]
+  },
+  {
+    "slug": "epicurus",
+    "name": "Epicurus",
+    "hanzi": "伊壁鸠鲁",
+    "ascii": "Epicurus",
+    "tradition": "greek",
+    "era": "341–270 BCE · Samos, Athens",
+    "role": "Founder of the Garden · pleasure, correctly understood",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Gardener",
+      "zh": "园中人"
+    },
+    "essence": "He was not against pleasure. He was against the kind of pleasure that costs you the next morning.",
+    "axes": {
+      "inner": 62,
+      "solitude": 70,
+      "motion": 18,
+      "ritual": 35,
+      "appetite": 85,
+      "turn": 30
+    },
+    "signals": [
+      "You have quietly stopped attending things you used to want to be seen at.",
+      "You measure a good day by how little it cost you.",
+      "You would trade ambition for a table with three people you trust."
+    ],
+    "quote": {
+      "text": "θάνατος οὐδὲν πρὸς ἡμᾶς.",
+      "translation": "Death is nothing to us.",
+      "source": "Epicurus, Letter to Menoeceus 125"
+    },
+    "places": [
+      "garden-athens"
+    ]
+  },
+  {
+    "slug": "heraclitus",
+    "name": "Heraclitus",
+    "hanzi": "赫拉克利特",
+    "ascii": "Heraclitus",
+    "tradition": "greek",
+    "era": "c. 535–475 BCE · Ephesus",
+    "role": "Presocratic · one book, about 130 fragments survive",
+    "category": "physics",
+    "archetype": {
+      "en": "The River and the Fire",
+      "zh": "河流与火"
+    },
+    "essence": "He held that the world is a process with a pattern: fire turns into sea and sea into earth and back, everything is in exchange, and the pattern is what he calls the logos — a formula you can hear but not easily believe, because it is the same in the kitchen and in the war.",
+    "axes": {
+      "inner": 60,
+      "solitude": 72,
+      "motion": 88,
+      "ritual": 25,
+      "appetite": 40,
+      "turn": 55
+    },
+    "signals": [
+      "You describe things by what they are turning into.",
+      "You find that the same rule keeps appearing in unrelated parts of your life.",
+      "You have been told you are obscure, and did not entirely disagree."
+    ],
+    "quote": {
+      "text": "ποταμῷ οὐκ ἔστιν ἐμβῆναι δὶς τῷ αὐτῷ",
+      "translation": "You cannot step into the same river twice.",
+      "source": "Heraclitus, fragment 91 (Plutarch's report; the wording is disputed)"
+    },
+    "places": []
+  },
+  {
+    "slug": "lucretius",
+    "name": "Lucretius",
+    "hanzi": "卢克莱修",
+    "ascii": "Lucretius",
+    "tradition": "greek",
+    "era": "c. 99–55 BCE · Rome",
+    "role": "Epicurean poet · De rerum natura, six books, in verse",
+    "category": "physics",
+    "archetype": {
+      "en": "The Poet of Atoms",
+      "zh": "原子诗人"
+    },
+    "essence": "He put Epicurus' physics into Latin verse so that the fear of death and the fear of gods could be argued away in the same breath — the world is atoms and void, and that is meant as relief, not as loss.",
+    "axes": {
+      "inner": 40,
+      "solitude": 55,
+      "motion": 62,
+      "ritual": 10,
+      "appetite": 45,
+      "turn": 45
+    },
+    "signals": [
+      "You would rather understand how something works than be consoled about it.",
+      "You notice when fear of an outcome is doing more work than the outcome.",
+      "You have argued a friend out of a superstition and then had to live with the silence afterwards."
+    ],
+    "quote": {
+      "text": "tantum religio potuit suadere malorum",
+      "translation": "So much evil could religion persuade men to.",
+      "source": "Lucretius, De rerum natura I.101"
+    },
+    "places": [
+      "herculaneum"
+    ]
+  },
+  {
+    "slug": "marcus-aurelius",
+    "name": "Marcus Aurelius",
+    "hanzi": "马可·奥勒留",
+    "ascii": "Marcus Aurelius",
+    "tradition": "greek",
+    "era": "121–180 CE · Rome, the Danube frontier",
+    "role": "Emperor · kept private notes he never published",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Emperor at Night",
+      "zh": "夜里的皇帝"
+    },
+    "essence": "He governed an empire by day and argued himself back to steadiness at night; the notes are not a manual for anyone else, they are a man talking himself down.",
+    "axes": {
+      "inner": 90,
+      "solitude": 88,
+      "motion": 50,
+      "ritual": 85,
+      "appetite": 50,
+      "turn": 40
+    },
+    "signals": [
+      "You rehearse the argument at night and then say almost nothing the next day.",
+      "You hold yourself to a standard you would not impose on anyone else.",
+      "You keep going back to the same few sentences to steady yourself."
+    ],
+    "quote": {
+      "text": "οἷα ἂν πολλάκις φαντασθῇς, τοιαύτη σοι ἔσται ἡ διάνοια· βάπτεται γὰρ ὑπὸ τῶν φαντασιῶν ἡ ψυχή.",
+      "translation": "The soul takes the colour of what it repeatedly imagines; dye it with these thoughts.",
+      "source": "Marcus Aurelius, Meditations 5.16"
+    },
+    "places": []
+  },
+  {
+    "slug": "parmenides",
+    "name": "Parmenides",
+    "hanzi": "巴门尼德",
+    "ascii": "Parmenides",
+    "tradition": "greek",
+    "era": "c. 515–450 BCE · Elea",
+    "role": "Presocratic · one poem, 160 lines survive, in three parts",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The Gate of What Is",
+      "zh": "存在之门"
+    },
+    "essence": "He wrote a poem in which a goddess tells him that there are two roads: that it is, and that it is not — and that only the first can be thought or said, because what is not cannot be known. Everything else in his poem follows from that: change, plurality, birth and death are the opinions of mortals, and the truth is one and unmoving.",
+    "axes": {
+      "inner": 82,
+      "solitude": 68,
+      "motion": 10,
+      "ritual": 20,
+      "appetite": 18,
+      "turn": 30
+    },
+    "signals": [
+      "You keep asking whether a thing exists before asking what it does.",
+      "You are unmoved by the objection that your position is impractical.",
+      "You have noticed that a word used two ways can make an argument disappear."
+    ],
+    "quote": {
+      "text": "ἡ μὲν ὅπως ἔστιν τε καὶ ὡς οὐκ ἔστι μὴ εἶναι",
+      "translation": "The one road: that it is, and that it cannot not be.",
+      "source": "Parmenides, fragment 2 (Diels-Kranz), from Sextus and Simplicius"
+    },
+    "places": []
+  },
+  {
+    "slug": "plato",
+    "name": "Plato",
+    "hanzi": "柏拉图",
+    "ascii": "Plato",
+    "tradition": "greek",
+    "era": "c. 428–348 BCE · Athens",
+    "role": "System-builder · founder of the Academy",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The Architect of the Invisible",
+      "zh": "造形者"
+    },
+    "essence": "He thought the world you can touch is a copy, and spent his life arguing about the original.",
+    "axes": {
+      "inner": 90,
+      "solitude": 66,
+      "motion": 18,
+      "ritual": 80,
+      "appetite": 30,
+      "turn": 35
+    },
+    "signals": [
+      "You keep looking for the rule behind the rule.",
+      "You are more moved by a well-built system than by a good argument.",
+      "You have explained something to yourself in a diagram that no one else has seen."
+    ],
+    "quote": {
+      "text": "Ἰδὲ γὰρ ἀνθρώπους οἷον ἐν καταγείῳ οἰκήσει σπηλαιώδει.",
+      "translation": "Picture people living in an underground dwelling, a cave.",
+      "source": "Plato, Republic 7.514a"
+    },
+    "places": [
+      "akademia"
+    ]
+  },
+  {
+    "slug": "plotinus",
+    "name": "Plotinus",
+    "hanzi": "普罗提诺",
+    "ascii": "Plotinus",
+    "tradition": "greek",
+    "era": "204/5–270 CE · Lycopolis, Alexandria, Rome",
+    "role": "Platonist · taught in Rome; his treatises were arranged by a student",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The One Who Turned Back",
+      "zh": "回望者"
+    },
+    "essence": "He held that everything real descends from a single source and that the work of a life is to turn around and go back toward it; the world is not evil, only lower.",
+    "axes": {
+      "inner": 92,
+      "solitude": 79,
+      "motion": 21,
+      "ritual": 45,
+      "appetite": 12,
+      "turn": 84
+    },
+    "signals": [
+      "You lose interest in a pleasure the moment you can name what it is doing to you.",
+      "You would rather understand one thing completely than finish ten things.",
+      "You have gone quiet for long stretches and come back with something you could not explain."
+    ],
+    "quote": {
+      "text": "ἄναγε ἐπὶ σαυτὸν καὶ βλέπε.",
+      "translation": "Go back into yourself and look.",
+      "source": "Plotinus, Enneads I.6.9"
+    },
+    "places": []
+  },
+  {
+    "slug": "protagoras",
+    "name": "Protagoras",
+    "hanzi": "普罗泰戈拉",
+    "ascii": "Protagoras",
+    "tradition": "greek",
+    "era": "c. 490–420 BCE · Abdera, Athens",
+    "role": "Sophist · Lectures and the lost book On the Gods; the openings survive as quotations",
+    "category": "epistemology",
+    "archetype": {
+      "en": "The Measure",
+      "zh": "尺度"
+    },
+    "essence": "He taught that a claim is true relative to the one who judges it, that opposite accounts can be made about any matter, and that the point of argument is not to find the truth but to make the better case prevail — which is either the founding insight of rhetoric or the end of philosophy, depending on who is describing him.",
+    "axes": {
+      "inner": 30,
+      "solitude": 35,
+      "motion": 70,
+      "ritual": 45,
+      "appetite": 62,
+      "turn": 65
+    },
+    "signals": [
+      "You can argue either side of a question and mean both.",
+      "You think the audience is part of the argument, not an obstacle to it.",
+      "You are suspicious of anyone who claims to have left the room."
+    ],
+    "quote": {
+      "text": "πάντων χρημάτων μέτρον ἐστὶν ἄνθρωπος",
+      "translation": "Of all things the measure is man.",
+      "source": "Protagoras, fragment 1, quoted by Plato in the Theaetetus and by Sextus"
+    },
+    "places": [
+      "athens-agora"
+    ]
+  },
+  {
+    "slug": "pyrrho",
+    "name": "Pyrrho",
+    "hanzi": "皮浪",
+    "ascii": "Pyrrho",
+    "tradition": "greek",
+    "era": "c. 360–270 BCE · Elis",
+    "role": "Sceptic · went to India with Alexander",
+    "category": "logic",
+    "archetype": {
+      "en": "The Suspender",
+      "zh": "悬置者"
+    },
+    "essence": "He did not say nothing is true. He said you cannot tell yet — and then he noticed how much lighter that was.",
+    "axes": {
+      "inner": 48,
+      "solitude": 78,
+      "motion": 20,
+      "ritual": 28,
+      "appetite": 30,
+      "turn": 90
+    },
+    "signals": [
+      "You would rather say 'I don't know yet' than join a side.",
+      "You notice how quickly certainty makes people unkind.",
+      "You have changed your mind about something big and told almost no one."
+    ],
+    "quote": null,
+    "places": [
+      "elis"
+    ]
+  },
+  {
+    "slug": "sextus",
+    "name": "Sextus Empiricus",
+    "hanzi": "塞克斯都",
+    "ascii": "Sextus",
+    "tradition": "greek",
+    "era": "c. 2nd c. CE · Alexandria? · location unknown",
+    "role": "Sceptic physician · Outlines of Pyrrhonism, Against the Professors",
+    "category": "epistemology",
+    "archetype": {
+      "en": "The Quietist",
+      "zh": "悬置者"
+    },
+    "essence": "He wrote the only systematic account of ancient scepticism that survives: not a denial that anything is true, but a method of setting equal arguments against each other until the assertion stops, and a report that the stopping is followed by quiet.",
+    "axes": {
+      "inner": 55,
+      "solitude": 58,
+      "motion": 22,
+      "ritual": 30,
+      "appetite": 35,
+      "turn": 60
+    },
+    "signals": [
+      "You can hold two sides of an argument without needing to land.",
+      "You distrust the confidence of people who have read one book.",
+      "You have noticed that your distress drops when you stop insisting on a verdict."
+    ],
+    "quote": null,
+    "places": []
+  },
+  {
+    "slug": "socrates",
+    "name": "Socrates",
+    "hanzi": "苏格拉底",
+    "ascii": "Socrates",
+    "tradition": "greek",
+    "era": "469–399 BCE · Athens",
+    "role": "Questioner · no writings of his own",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Questioner",
+      "zh": "追问者"
+    },
+    "essence": "He never told anyone what to think. He asked until the answer fell apart, and then asked what was left.",
+    "axes": {
+      "inner": 80,
+      "solitude": 45,
+      "motion": 72,
+      "ritual": 30,
+      "appetite": 55,
+      "turn": 85
+    },
+    "signals": [
+      "You keep asking after the meeting has decided, and it costs you.",
+      "You would rather be wrong out loud than agreeable in silence.",
+      "You distrust any answer you can repeat without having tested it."
+    ],
+    "quote": {
+      "text": "ὁ δὲ ἀνεξέταστος βίος οὐ βιωτὸς ἀνθρώπῳ.",
+      "translation": "The unexamined life is not to be lived by a human being.",
+      "source": "Plato, Apology 38a"
+    },
+    "places": [
+      "athens-agora"
+    ]
+  },
+  {
+    "slug": "zeno-citium",
+    "name": "Zeno of Citium",
+    "hanzi": "芝诺",
+    "ascii": "Zeno",
+    "tradition": "greek",
+    "era": "c. 334–262 BCE · Citium, Athens",
+    "role": "Founder of Stoicism · a Phoenician in Athens",
+    "category": "ethics",
+    "archetype": {
+      "en": "The Porter",
+      "zh": "承重者"
+    },
+    "essence": "He taught that what happens is not up to you, and what you do about it is — and then he practised saying it for fifty years.",
+    "axes": {
+      "inner": 78,
+      "solitude": 50,
+      "motion": 30,
+      "ritual": 92,
+      "appetite": 18,
+      "turn": 45
+    },
+    "signals": [
+      "You get calmer as things get worse, and it worries people.",
+      "You keep a routine that looks boring from outside and holds you up from inside.",
+      "You have already decided what you will not compromise, and you rarely mention it."
+    ],
+    "quote": null,
+    "places": [
+      "stoa-poikile"
+    ]
+  },
+  {
+    "slug": "carvaka",
+    "name": "Carvaka",
+    "hanzi": "斫婆迦",
+    "ascii": "Carvaka",
+    "tradition": "indian",
+    "era": "c. 6th c. BCE onward · dates disputed · India",
+    "role": "Materialist school · every surviving word is a quotation inside a refutation",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "The One They Quoted to Refute",
+      "zh": "被引来反驳的人"
+    },
+    "essence": "They held that only what can be perceived exists, that nothing waits on the other side of death, and that the good life is available in this one — and we know this only because their opponents wrote it down in order to refute it.",
+    "axes": {
+      "inner": 22,
+      "solitude": 43,
+      "motion": 72,
+      "ritual": 17,
+      "appetite": 78,
+      "turn": 31
+    },
+    "signals": [
+      "You ask what would count as evidence before you ask whether a claim is comforting.",
+      "You have little patience for a rule whose only reason is that it is old.",
+      "You would rather have the evening than the promise about afterwards."
+    ],
+    "quote": null,
+    "places": []
+  },
+  {
+    "slug": "nagarjuna",
+    "name": "Nāgārjuna",
+    "hanzi": "龙树",
+    "ascii": "Nagarjuna",
+    "tradition": "indian",
+    "era": "c. 150–250 CE · South India, Andhra",
+    "role": "Madhyamaka · the Mulamadhyamakakarika, 449 verses in 27 chapters",
+    "category": "metaphysics",
+    "archetype": {
+      "en": "Emptiness of Emptiness",
+      "zh": "空亦复空"
+    },
+    "essence": "He argued that nothing has own-being: things arise dependently, and because they depend they cannot be independent, and because they are not independent they are empty. Emptiness is not a substance behind things — it is the name for the fact that they have none, which is why he insists that emptiness itself is empty.",
+    "axes": {
+      "inner": 85,
+      "solitude": 72,
+      "motion": 30,
+      "ritual": 40,
+      "appetite": 25,
+      "turn": 80
+    },
+    "signals": [
+      "You keep dissolving a distinction and then noticing you need it back.",
+      "You distrust any answer that requires a foundation.",
+      "You have argued yourself out of a position you still live by."
+    ],
+    "quote": {
+      "text": "śūnyatā śūnyatā",
+      "translation": "Emptiness too is empty.",
+      "source": "Nagarjuna, Mulamadhyamakakarika 13.8 and the tradition's formula; the Sanskrit phrase is a later scholastic summary"
+    },
+    "places": []
+  }
+]
