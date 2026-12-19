@@ -2,22 +2,25 @@
 
 Six-axis placements for **32 ancient thinkers** — 15 Greek, 15 Chinese, 2 Indian — each scored 0–100 on *inner, solitude, motion, ritual, appetite, turn*, with the archetype, the one-line essence, three behavioural signals and one sourced quotation that the placement is meant to explain.
 
-This is the data behind the free test at [philosophypath.com](https://philosophypath.com). It is published so that a claim like "Socrates is the Questioner" can be inspected, disagreed with, and re-used — not so it can be mistaken for measurement.
+This is the data behind the free test at [philosophypath.com](https://philosophypath.com), published so that a claim like "Socrates is the Questioner" can be inspected, disagreed with, and re-used — not so it can be mistaken for measurement.
+
+The public test draws on **24** of the 32 figures; its 96 types are anchored to that count, so the other 8 are complete records held back rather than half-finished ones. Each record carries `inTest` (`true` for the 24, `false` for the 8) and `match.mjs` queries the 24 by default.
 
 ## What is in here
 
 | File | What it is |
 |---|---|
-| `data/thinkers.json` | 32 records: slug, name, hanzi, tradition, era, role, archetype, essence, six axis scores, three signals, one quotation with source, associated places |
-| `data/thinkers.csv` | The same scores, flat: one row per thinker, six numeric columns |
+| `data/thinkers.json` | 32 records: slug, inTest, name, hanzi, tradition, era, role, archetype, essence, six axis scores, three signals, one quotation with source, associated places |
+| `data/thinkers.csv` | The same scores, flat: one row per thinker, an `in_test` flag, six numeric columns |
 | `data/axis-prompts.json` | The editorial text that defines what a high score on each axis means, written per life domain (work, people, week) |
-| `match.mjs` | Reference matcher: given six numbers, returns the three nearest figures |
-| `verify.mjs` | Checks the table's internal consistency and re-derives the matcher's behaviour |
+| `match.mjs` | Reference matcher: given six numbers, returns the three nearest figures (24 in the test, or all 32 with `--all`) |
+| `verify.mjs` | Checks the table's internal consistency, the 24/8 split, and re-derives the matcher's behaviour |
 
 ## Use it
 
 ```sh
 node match.mjs 80,45,72,30,55,85
+node match.mjs 80,45,72,30,55,85 --all
 ```
 
 Output is the three closest figures by Euclidean distance in the six-axis space, with distance and archetype. `verify.mjs` asserts that every figure's own vector comes back first when used as a query, which is the cheapest possible check that the file and the matcher agree.
@@ -30,12 +33,12 @@ Output is the three closest figures by Euclidean distance in the six-axis space,
 
 ## Scores at a glance
 
-| Tradition | Figures |
-|---|---|
-| Greek | 15 |
-| Chinese | 15 |
-| Indian | 2 |
-| **Total** | **32** |
+| Tradition | In the test | Prepared, not in test | Total |
+|---|---|---|---|
+| Greek | 12 | 3 | 15 |
+| Chinese | 11 | 4 | 15 |
+| Indian | 1 | 1 | 2 |
+| **Total** | **24** | **8** | **32** |
 
 ## Licence
 
