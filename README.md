@@ -46,3 +46,9 @@ Output is the three closest figures by Euclidean distance in the six-axis space,
 - Code (`*.mjs`): MIT.
 
 Attribution: Chinamaxxing Guide, *Ancient Thinkers on Six Axes*, v1.0.0 (2026), https://github.com/chinamaxxingguide/ancient-thinkers-axes
+
+## Where this data is used
+
+These axes drive the tests and the type plates at **ancientphilosophypath.com/tests/** and **ancientphilosophypath.com/types/**. Both pages carry a "How to cite" block that points back here.
+
+24 of the 32 thinkers are live in the test; the other 8 are marked `inTest: false` and are kept in the file on purpose, so the unused positions stay visible rather than hidden. If you quote this, cite the version (v1.0.0).
